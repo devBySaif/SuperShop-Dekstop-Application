@@ -1,0 +1,2 @@
+﻿DELETE FROM Category
+WHERE Id IS NULL AND CategoryName IS NULL AND Description IS NULL;
